@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1",
+    "sender": "+1 (555) 019-2834",
+    "sender_name": "Sarah (Project Manager)",
+    "message": "Hey! Are we still on for the project sync at 3 PM today? I need to know if the slides are ready.",
+    "timestamp": "2026-07-11T14:30:00Z"
+  },
+  {
+    "id": "2",
+    "sender": "+1 (555) 014-9988",
+    "sender_name": "John (Developer)",
+    "message": "Hey, I ran into a blocker with the database migration. Can you help me review the schema errors? Here is the trace: OperationalError: no such table: users.",
+    "timestamp": "2026-07-11T14:15:00Z"
+  },
+  {
+    "id": "3",
+    "sender": "+1 (555) 017-4433",
+    "sender_name": "Mom",
+    "message": "Hi sweetie, don't forget to buy milk on your way back! Love you.",
+    "timestamp": "2026-07-11T12:00:00Z"
+  },
+  {
+    "id": "4",
+    "sender": "+1 (555) 012-7766",
+    "sender_name": "Unknown",
+    "message": "CONGRATULATIONS! You have won a $1000 Amazon Gift Card. Click here to claim: http://scam-link.com/win",
+    "timestamp": "2026-07-11T11:45:00Z"
+  },
+  {
+    "id": "5",
+    "sender": "+1 (555) 011-2233",
+    "sender_name": "Alex (Sales)",
+    "message": "Hi, we received your inquiry about the enterprise package. Would you like to schedule a demo call tomorrow at 10 AM?",
+    "timestamp": "2026-07-11T10:00:00Z"
+  }
+]
